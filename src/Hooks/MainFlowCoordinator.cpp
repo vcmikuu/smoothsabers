@@ -14,21 +14,3 @@ using namespace GlobalNamespace;
 /// The original method is called after this hook with no changes.
 ///
 /// MainFlowCoordinator::DidActivate is a method that is called when the MainFlowCoordinator is activated as the main menu is shown.
-MAKE_LATE_HOOK_MATCH(
-    MainFlowCoordinator_DidActivate,
-    &MainFlowCoordinator::DidActivate,
-    void,
-    MainFlowCoordinator* self,
-    bool firstActivation,
-    bool addedToHierarchy,
-    bool screenSystemEnabling
-) {
-    Logger.debug(
-        "MainFlowCoordinator::DidActivate called with firstActivation={}, addedToHierarchy={}, screenSystemEnabling={}",
-        firstActivation,
-        addedToHierarchy,
-        screenSystemEnabling
-    );
-
-    MainFlowCoordinator_DidActivate(self, firstActivation, addedToHierarchy, screenSystemEnabling);
-}

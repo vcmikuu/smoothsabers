@@ -2,7 +2,7 @@
   "configurations": [
     {
       "defines": [
-        "MOD_ID=\"MyTemplateModId\"",
+        "MOD_ID=\"smoothsabers\"",
         "VERSION=\"0.1.0\"",
         "__GNUC__",
         "__aarch64__"

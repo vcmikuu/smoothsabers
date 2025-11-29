@@ -4,11 +4,11 @@
   "name": "${mod_name}",
   "id": "${mod_id}",
   "coverImage": "cover.png",
-  "author": "MyTemplateModAuthor",
+  "author": "laynia",
   "version": "${version}",
   "packageId": "com.beatgames.beatsaber",
   "packageVersion": "1.40.8_7379",
-  "description": "MyTemplateModDescription",
+  "description": "Adds a visualizer to the menu",
   "dependencies": [],
   "modFiles": [
     "${binary}"

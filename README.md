@@ -1,6 +1,8 @@
-# MyTemplateModName
+# MenuVisualizer
 
-MyTemplateModDescription
+Adds a visualizer to the menu
+
+**WORKS GREAT WITH BLOOM ENABLED (GRAPHICTWEAKS)**
 
 - `qpm s build` to build.
 - `qpm s clean` to build with a clean build path.

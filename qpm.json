@@ -4,12 +4,12 @@
   "sharedDir": "shared",
   "dependenciesDir": "extern",
   "info": {
-    "name": "MyTemplateModName",
-    "id": "MyTemplateModId",
+    "name": "MenuVisualizer",
+    "id": "menuvisualizers",
     "version": "0.1.0",
     "url": null,
     "additionalData": {
-      "overrideSoName": "libMyTemplateModId.so",
+      "overrideSoName": "libmenuvisualizers.so",
       "cmake": true
     }
   },
@@ -71,7 +71,7 @@
       "./extern/libs"
     ],
     "qmodIncludeFiles": [],
-    "qmodOutput": "./MyTemplateModName.qmod"
+    "qmodOutput": "./MenuVisualizer.qmod"
   },
   "dependencies": [
     {
@@ -90,6 +90,11 @@
       "additionalData": {}
     },
     {
+      "id": "bsml",
+      "versionRange": "0.4.55",
+      "additionalData": {}
+    },
+    {
       "id": "mmkay",
       "versionRange": "^0.2.1",
       "additionalData": {}
@@ -97,6 +102,21 @@
     {
       "id": "paper2_scotland2",
       "versionRange": "^4.6.4",
+      "additionalData": {}
+    },
+    {
+      "id": "custom-types",
+      "versionRange": "^0.18.3",
+      "additionalData": {}
+    },
+    {
+      "id": "lapiz",
+      "versionRange": "^0.2.23",
+      "additionalData": {}
+    },
+    {
+      "id": "config-utils",
+      "versionRange": "^2.0.3",
       "additionalData": {}
     },
     {
